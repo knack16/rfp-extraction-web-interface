@@ -1,0 +1,5 @@
+{
+  "name": "RFP Security Analyzer",
+  "description": "An application to upload and analyze Request for Proposal (RFP) documents, extracting key security and commercial information using AI.",
+  "requestFramePermissions": []
+}
